@@ -232,13 +232,15 @@ A collection of SQL projects and analytical queries focused on solving business 
 
 ---
 
+
 ## 📊 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VedantWadhonkar&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="Contribution Graph"/>
+<img src="https://ghchart.rshah.org/2563EB/VedantWadhonkar" width="100%" alt="GitHub Contribution Chart"/>
 
 </div>
+
 
 ---
 
